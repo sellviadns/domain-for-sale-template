@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<!--
+  Domain for sale: free one-file template by sellviaDNS (https://sellviadns.com). MIT licence.
+  Edit the four things marked EDIT below: domain, price, e-mail and colour. No JavaScript, no build step.
+  Upload it as index.html to the domain you are selling. Keeping the small credit at the bottom is appreciated.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<!-- EDIT 1: your domain -->
+<title>example.com is for sale</title>
+<meta name="description" content="The domain name example.com is for sale. Contact the owner directly.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500..800&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* EDIT 4: your colour */
+  --accent:#ff5a1f;
+  --bg:#f4f3f0;
+  --card:#ffffff;
+  --ink:#2b2724;
+  --muted:#77706a;
+  --edge:#e8e5e0;
+  --cloth:#ffffff;
+  --stripe:var(--accent);
+  --roof-shadow:rgba(43,39,36,.14);
+  --shadow:0 1px 2px rgba(43,39,36,.05),0 18px 40px -22px rgba(43,39,36,.25);
+  --font:'Outfit',system-ui,-apple-system,'Segoe UI',sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;display:flex;flex-direction:column;min-height:100svh;background:var(--bg);color:var(--ink);font-family:var(--font);-webkit-font-smoothing:antialiased}
+svg{display:block}
+.stage{flex:1;display:flex;align-items:center;justify-content:center;padding:48px 22px}
+.wrap{width:100%;max-width:500px;container-type:inline-size}
+.awning{position:relative;z-index:2;width:calc(100% + 24px);margin-inline:-12px;filter:drop-shadow(0 2px 1px var(--roof-shadow)) drop-shadow(0 7px 7px var(--roof-shadow));pointer-events:none}
+.awning svg{width:100%;height:auto;overflow:visible}
+.awning .canvas{fill:var(--cloth)}
+.awning .stripe{fill:var(--stripe)}
+.awning .hem{fill:none;stroke:#fffbea;stroke-opacity:.56;stroke-width:1.15;stroke-dasharray:2.3 2.6;stroke-linecap:round}
+.awning .hem-alt{stroke:var(--accent);stroke-opacity:.55}
+.card{position:relative;z-index:1;margin-top:-5.3%;padding:clamp(44px,13cqi,60px) clamp(22px,8cqi,40px) clamp(28px,8cqi,38px);border:1px solid var(--edge);border-top:0;border-radius:0 0 24px 24px;background:var(--card);box-shadow:var(--shadow);text-align:center}
+.badge{display:inline-block;padding:5px 12px;border-radius:999px;background:color-mix(in srgb,var(--accent) 12%,#fff);color:color-mix(in srgb,var(--accent) 55%,var(--ink));font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+/* Long names shrink to fit: set --n on h1 to the number of characters before the extension. */
+h1{margin:14px 0 20px;font-weight:800;font-size:min(clamp(2rem,12cqi,3.6rem),max(1.5rem,calc(84cqi/(var(--n,10)*.6))));letter-spacing:-.03em;line-height:1.05;overflow-wrap:anywhere}
+h1 span{font-weight:700;color:color-mix(in srgb,var(--accent) 60%,var(--ink))}
+.price{margin:0;font-size:1.5rem;font-weight:700;padding-top:18px;border-top:1px solid var(--edge)}
+.sub{margin:4px 0 26px;color:var(--muted);font-size:.95rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;width:100%;padding:15px 22px;border-radius:999px;background:var(--ink);color:#fff;font-weight:700;font-size:1rem;text-decoration:none;transition:background .15s}
+.btn:hover{background:color-mix(in srgb,var(--ink) 82%,var(--accent))}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.btn svg{width:18px;height:18px}
+.credit{position:fixed;right:14px;bottom:10px;margin:0;font-size:.72rem;color:var(--muted);opacity:.75}
+.credit a{color:inherit;font-weight:600;text-decoration:none}
+.credit a:hover{text-decoration:underline}
+.credit:hover{opacity:1}
+@media (max-width:520px){.credit{position:static;padding:0 18px 12px;text-align:center}}
+</style>
+</head>
+<body>
+<main class="stage">
+  <div class="wrap">
+    <div class="awning" aria-hidden="true">
+      <svg viewBox="0 0 546 66" xmlns="http://www.w3.org/2000/svg" focusable="false">
+        <defs>
+          <linearGradient id="roof-light" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#2b2724" stop-opacity=".09"/>
+            <stop offset=".13" stop-color="#fffdf5" stop-opacity=".2"/>
+            <stop offset=".7" stop-color="#fffdf5" stop-opacity=".035"/>
+            <stop offset="1" stop-color="#2b2724" stop-opacity=".09"/>
+          </linearGradient>
+          <linearGradient id="fold-light" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#2b2724" stop-opacity=".17"/>
+            <stop offset=".19" stop-color="#2b2724" stop-opacity=".045"/>
+            <stop offset=".72" stop-color="#fffdf5" stop-opacity=".025"/>
+            <stop offset="1" stop-color="#2b2724" stop-opacity=".085"/>
+          </linearGradient>
+          <path id="scallop" d="M0 35H42V44C42 56 33 65 21 65S0 56 0 44Z"/>
+          <path id="stitch" d="M3.5 43.5C3.5 53.5 11 61 21 61S38.5 53.5 38.5 43.5"/>
+          <g id="red-fold">
+            <use href="#scallop" class="stripe"/>
+            <use href="#scallop" fill="url(#fold-light)"/>
+            <use href="#stitch" class="hem"/>
+          </g>
+          <g id="cream-fold">
+            <use href="#scallop" class="canvas"/>
+            <use href="#scallop" fill="url(#fold-light)"/>
+            <use href="#stitch" class="hem hem-alt"/>
+          </g>
+          <path id="roof" d="M0 36 12 7Q15 1 23 1H523Q531 1 534 7L546 36Z"/>
+          <clipPath id="roof-clip"><use href="#roof"/></clipPath>
+        </defs>
+        <g clip-path="url(#roof-clip)">
+          <use href="#roof" style="fill:var(--cloth)"/>
+          <path style="fill:var(--stripe)" d="M0 0H54L42 36H0ZM94 0H134L126 36H84ZM173 0H213L210 36H168ZM253 0H293L294 36H252ZM333 0H373L378 36H336ZM412 0H452L462 36H420ZM492 0H546V36H504Z"/>
+          <use href="#roof" fill="url(#roof-light)"/>
+          <path d="M10 5H536" fill="none" stroke="#fff8e1" stroke-opacity=".42" stroke-width="1.5"/>
+        </g>
+        <g transform="translate(0 0)"><path d="M0 35H42V44C42 56 33 65 21 65S0 56 0 44Z" style="fill:var(--stripe)"/><path d="M0 35H42V44C42 56 33 65 21 65S0 56 0 44Z" fill="url(#fold-light)"/><path d="M3.5 43.5C3.5 53.5 11 61 21 61S38.5 53.5 38.5 43.5" style="fill:none;stroke:#fffbea;stroke-opacity:.56;stroke-width:1.15;stroke-dasharray:2.3 2.6;stroke-linecap:round"/></g>
+        <g transform="translate(42 0)"><path d="M0 35H42V44C42 56 33 65 21 65S0 56 0 44Z" style="fill:var(--cloth)"/><path d="M0 35H42V44C42 56 33 65 21 65S0 56 0 44Z" fill="url(#fold-light)"/><path d="M3.5 43.5C3.5 53.5 11 61 21 61S38.5 53.5 38.5 43.5" style="fill:none;stroke:var(--accent);stroke-opacity:.5;stroke-width:1.15;stroke-dasharray:2.3 2.6;stroke-linecap:round"/></g>
+        <g transform="translate(84 0)"><path d="M0 35H42V44C42 56 33 65 21 65S0 56 0 44Z" style="fill:var(--stripe)"/><path d="M0 35H42V44C42 56 33 65 21 65S0 56 0 44Z" fill="url(#fold-light)"/><path d="M3.5 43.5C3.5 53.5 11 61 21 61S38.5 53.5 38.5 43.5" style="fill:none;stroke:#fffbea;stroke-opacity:.56;stroke-width:1.15;stroke-dasharray:2.3 2.6;stroke-linecap:round"/></g>
+        <g transform="translate(126 0)"><path d="M0 35H42V44C42 56 33 65 21 65S0 56 0 44Z" style="fill:var(--cloth)"/><path d="M0 35H42V44C42 56 33 65 21 65S0 56 0 44Z" fill="url(#fold-light)"/><path d="M3.5 43.5C3.5 53.5 11 61 21 61S38.5 53.5 38.5 43.5" style="fill:none;stroke:var(--accent);stroke-opacity:.5;stroke-width:1.15;stroke-dasharray:2.3 2.6;stroke-linecap:round"/></g>
+        <g transform="translate(168 0)"><path d="M0 35H42V44C42 56 33 65 21 65S0 56 0 44Z" style="fill:var(--stripe)"/><path d="M0 35H42V44C42 56 33 65 21 65S0 56 0 44Z" fill="url(#fold-light)"/><path d="M3.5 43.5C3.5 53.5 11 61 21 61S38.5 53.5 38.5 43.5" style="fill:none;stroke:#fffbea;stroke-opacity:.56;stroke-width:1.15;stroke-dasharray:2.3 2.6;stroke-linecap:round"/></g>
+        <g transform="translate(210 0)"><path d="M0 35H42V44C42 56 33 65 21 65S0 56 0 44Z" style="fill:var(--cloth)"/><path d="M0 35H42V44C42 56 33 65 21 65S0 56 0 44Z" fill="url(#fold-light)"/><path d="M3.5 43.5C3.5 53.5 11 61 21 61S38.5 53.5 38.5 43.5" style="fill:none;stroke:var(--accent);stroke-opacity:.5;stroke-width:1.15;stroke-dasharray:2.3 2.6;stroke-linecap:round"/></g>
+        <g transform="translate(252 0)"><path d="M0 35H42V44C42 56 33 65 21 65S0 56 0 44Z" style="fill:var(--stripe)"/><path d="M0 35H42V44C42 56 33 65 21 65S0 56 0 44Z" fill="url(#fold-light)"/><path d="M3.5 43.5C3.5 53.5 11 61 21 61S38.5 53.5 38.5 43.5" style="fill:none;stroke:#fffbea;stroke-opacity:.56;stroke-width:1.15;stroke-dasharray:2.3 2.6;stroke-linecap:round"/></g>
+        <g transform="translate(294 0)"><path d="M0 35H42V44C42 56 33 65 21 65S0 56 0 44Z" style="fill:var(--cloth)"/><path d="M0 35H42V44C42 56 33 65 21 65S0 56 0 44Z" fill="url(#fold-light)"/><path d="M3.5 43.5C3.5 53.5 11 61 21 61S38.5 53.5 38.5 43.5" style="fill:none;stroke:var(--accent);stroke-opacity:.5;stroke-width:1.15;stroke-dasharray:2.3 2.6;stroke-linecap:round"/></g>
+        <g transform="translate(336 0)"><path d="M0 35H42V44C42 56 33 65 21 65S0 56 0 44Z" style="fill:var(--stripe)"/><path d="M0 35H42V44C42 56 33 65 21 65S0 56 0 44Z" fill="url(#fold-light)"/><path d="M3.5 43.5C3.5 53.5 11 61 21 61S38.5 53.5 38.5 43.5" style="fill:none;stroke:#fffbea;stroke-opacity:.56;stroke-width:1.15;stroke-dasharray:2.3 2.6;stroke-linecap:round"/></g>
+        <g transform="translate(378 0)"><path d="M0 35H42V44C42 56 33 65 21 65S0 56 0 44Z" style="fill:var(--cloth)"/><path d="M0 35H42V44C42 56 33 65 21 65S0 56 0 44Z" fill="url(#fold-light)"/><path d="M3.5 43.5C3.5 53.5 11 61 21 61S38.5 53.5 38.5 43.5" style="fill:none;stroke:var(--accent);stroke-opacity:.5;stroke-width:1.15;stroke-dasharray:2.3 2.6;stroke-linecap:round"/></g>
+        <g transform="translate(420 0)"><path d="M0 35H42V44C42 56 33 65 21 65S0 56 0 44Z" style="fill:var(--stripe)"/><path d="M0 35H42V44C42 56 33 65 21 65S0 56 0 44Z" fill="url(#fold-light)"/><path d="M3.5 43.5C3.5 53.5 11 61 21 61S38.5 53.5 38.5 43.5" style="fill:none;stroke:#fffbea;stroke-opacity:.56;stroke-width:1.15;stroke-dasharray:2.3 2.6;stroke-linecap:round"/></g>
+        <g transform="translate(462 0)"><path d="M0 35H42V44C42 56 33 65 21 65S0 56 0 44Z" style="fill:var(--cloth)"/><path d="M0 35H42V44C42 56 33 65 21 65S0 56 0 44Z" fill="url(#fold-light)"/><path d="M3.5 43.5C3.5 53.5 11 61 21 61S38.5 53.5 38.5 43.5" style="fill:none;stroke:var(--accent);stroke-opacity:.5;stroke-width:1.15;stroke-dasharray:2.3 2.6;stroke-linecap:round"/></g>
+        <g transform="translate(504 0)"><path d="M0 35H42V44C42 56 33 65 21 65S0 56 0 44Z" style="fill:var(--stripe)"/><path d="M0 35H42V44C42 56 33 65 21 65S0 56 0 44Z" fill="url(#fold-light)"/><path d="M3.5 43.5C3.5 53.5 11 61 21 61S38.5 53.5 38.5 43.5" style="fill:none;stroke:#fffbea;stroke-opacity:.56;stroke-width:1.15;stroke-dasharray:2.3 2.6;stroke-linecap:round"/></g>
+        <path d="M1 35H545" fill="none" stroke="#fff8df" stroke-opacity=".52" stroke-width="1.6" stroke-linecap="round"/>
+        <path d="M1 37H545" fill="none" stroke="#2b2724" stroke-opacity=".12" stroke-width="1"/>
+      </svg>
+    </div>
+    <article class="card">
+      <span class="badge">Domain for sale</span>
+      <!-- EDIT 1: your domain (and --n = number of letters before the dot) -->
+      <h1 style="--n:7">example<span>.com</span></h1>
+      <!-- EDIT 2: your price, or write "Make an offer" -->
+      <p class="price">€5,000</p>
+      <p class="sub">Offers welcome. You deal directly with the owner.</p>
+      <!-- EDIT 3: your e-mail address (twice the domain in the subject) -->
+      <a class="btn" href="mailto:you@example.com?subject=example.com%20for%20sale">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+        Contact the owner
+      </a>
+    </article>
+  </div>
+</main>
+<p class="credit">Template by <a href="https://sellviadns.com/">sellviaDNS</a>: the easier way to sell your domain for free</p>
+</body>
+</html>
